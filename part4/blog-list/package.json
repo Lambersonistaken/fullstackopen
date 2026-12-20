@@ -1,19 +1,18 @@
 {
-  "name": "phonebook-backend",
+  "name": "blog-list",
   "version": "1.0.0",
-  "description": "backend for phonebook",
-  "license": "MIT",
-  "author": "lamberson",
-  "type": "commonjs",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node index.js",
     "dev": "node --watch index.js"
   },
+  "author": "lamberson",
+  "license": "MIT",
+  "description": "",
   "dependencies": {
-    "cors": "^2.8.6",
-    "express": "^5.2.1",
-    "morgan": "^1.10.1"
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
   }
 }
